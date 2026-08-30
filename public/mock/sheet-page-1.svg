@@ -1,0 +1,56 @@
+<svg width="1000" height="1400" viewBox="0 0 1000 1400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .ruled { stroke: #cfd6e6; stroke-width: 1; }
+      .margin { stroke: #e8a6a0; stroke-width: 2; }
+      .hand { font-family: 'Segoe Script','Comic Sans MS', cursive; fill: #2f3a68; }
+      .lbl { font-family: 'Segoe UI', sans-serif; fill: #9aa1b5; font-size: 13px; }
+    </style>
+  </defs>
+  <rect width="1000" height="1400" fill="#fbfbf7"/>
+  <line x1="90" y1="0" x2="90" y2="1400" class="margin"/>
+  <g>
+    <!-- ruled lines every 38px -->
+  </g>
+  <text x="60" y="52" class="lbl">Answer Sheet — Aanya Sharma — Page 1 of 2</text>
+
+  <!-- Q1 -->
+  <text x="60" y="118" class="hand" font-size="20" font-weight="bold">Q1.</text>
+  <text x="115" y="118" class="hand" font-size="20">Plants absorb carbon dioxide from the</text>
+  <text x="115" y="152" class="hand" font-size="20">air during photosynthesis.</text>
+
+  <!-- Q2 -->
+  <text x="60" y="222" class="hand" font-size="20" font-weight="bold">Q2.</text>
+  <text x="115" y="222" class="hand" font-size="20">Photosynthesis is the process by which</text>
+  <text x="115" y="256" class="hand" font-size="20">green plants make food using sunlight,</text>
+  <text x="115" y="290" class="hand" font-size="20">water and carbon dioxide, releasing</text>
+  <text x="115" y="324" class="hand" font-size="20">oxygen as a by-product.</text>
+
+  <!-- Q5 answered out of order -->
+  <text x="60" y="392" class="hand" font-size="20" font-weight="bold">Q5.</text>
+  <text x="115" y="392" class="hand" font-size="20">Nephron: Bowman's capsule collects</text>
+  <text x="115" y="426" class="hand" font-size="20">filtrate from the glomerulus, which passes</text>
+  <text x="115" y="460" class="hand" font-size="20">through the tubule into the collecting duct.</text>
+  <text x="700" y="500" class="hand" font-size="14" fill="#9aa1b5">(diagram sketch)</text>
+
+  <!-- Q3 part 1, continues on page 2 -->
+  <text x="60" y="600" class="hand" font-size="20" font-weight="bold">Q3.</text>
+  <text x="115" y="600" class="hand" font-size="20">The digestive system breaks down food</text>
+  <text x="115" y="634" class="hand" font-size="20">into nutrients the body can absorb. Food</text>
+  <text x="115" y="668" class="hand" font-size="20">travels from the mouth to the stomach,</text>
+  <text x="115" y="702" class="hand" font-size="20">where acids and enzymes begin breaking</text>
+  <text x="115" y="736" class="hand" font-size="20">it down further. It then enters the small</text>
+  <text x="115" y="770" class="hand" font-size="20">intestine...</text>
+  <text x="700" y="780" class="hand" font-size="14" fill="#9aa1b5">(continued on page 2)</text>
+
+  <!-- Unmapped scribble -->
+  <text x="60" y="945" class="hand" font-size="18" font-style="italic">Note to self — revise diagram labels</text>
+  <text x="60" y="979" class="hand" font-size="18" font-style="italic">before next test!</text>
+
+  <g stroke="#e3e6ee" stroke-width="1">
+    <line x1="60" y1="170" x2="940" y2="170"/>
+    <line x1="60" y1="345" x2="940" y2="345"/>
+    <line x1="60" y1="520" x2="940" y2="520"/>
+    <line x1="60" y1="800" x2="940" y2="800"/>
+  </g>
+</svg>

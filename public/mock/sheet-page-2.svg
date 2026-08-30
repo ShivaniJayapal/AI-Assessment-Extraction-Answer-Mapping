@@ -1,0 +1,44 @@
+<svg width="1000" height="1400" viewBox="0 0 1000 1400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .margin { stroke: #e8a6a0; stroke-width: 2; }
+      .hand { font-family: 'Segoe Script','Comic Sans MS', cursive; fill: #2f3a68; }
+      .lbl { font-family: 'Segoe UI', sans-serif; fill: #9aa1b5; font-size: 13px; }
+    </style>
+  </defs>
+  <rect width="1000" height="1400" fill="#fbfbf7"/>
+  <line x1="90" y1="0" x2="90" y2="1400" class="margin"/>
+  <text x="60" y="52" class="lbl">Answer Sheet — Aanya Sharma — Page 2 of 2</text>
+
+  <!-- Q3 continuation -->
+  <text x="60" y="118" class="hand" font-size="20" font-style="italic">...intestine, where villi absorb the</text>
+  <text x="115" y="152" class="hand" font-size="20">nutrients into the bloodstream.</text>
+
+  <!-- Q6 -->
+  <text x="60" y="252" class="hand" font-size="20" font-weight="bold">Q6.</text>
+  <text x="115" y="252" class="hand" font-size="20">Transpiration is the loss of water vapour</text>
+  <text x="115" y="286" class="hand" font-size="20">from leaves through stomata. It increases</text>
+  <text x="115" y="320" class="hand" font-size="20">with higher temperature and wind speed.</text>
+
+  <!-- Q7 -->
+  <text x="60" y="422" class="hand" font-size="20" font-weight="bold">Q7.</text>
+  <text x="115" y="422" class="hand" font-size="20">Xylem vessels are long, hollow tubes with</text>
+  <text x="115" y="456" class="hand" font-size="20">lignified walls that allow one-way transport</text>
+  <text x="115" y="490" class="hand" font-size="20">of water from roots to leaves.</text>
+
+  <!-- Q8(a) -->
+  <text x="60" y="592" class="hand" font-size="20" font-weight="bold">Q8(a).</text>
+  <text x="115" y="592" class="hand" font-size="20">Plant A grew taller with broad dark green</text>
+  <text x="115" y="626" class="hand" font-size="20">leaves; Plant B stayed short and pale.</text>
+
+  <!-- Q8(b) -->
+  <text x="60" y="700" class="hand" font-size="20" font-weight="bold">Q8(b).</text>
+  <text x="115" y="700" class="hand" font-size="20">Move Plant B into brighter light.</text>
+
+  <g stroke="#e3e6ee" stroke-width="1">
+    <line x1="60" y1="170" x2="940" y2="170"/>
+    <line x1="60" y1="345" x2="940" y2="345"/>
+    <line x1="60" y1="515" x2="940" y2="515"/>
+    <line x1="60" y1="655" x2="940" y2="655"/>
+  </g>
+</svg>
